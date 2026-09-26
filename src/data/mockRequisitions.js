@@ -1,0 +1,93 @@
+export const initialRequisitions = [
+  {
+    id: 'REQ-8902',
+    hospital: 'City Trauma Center ICU',
+    locationDetail: 'Attn: Dr. Vance (Bed 4 Trauma Bay)',
+    group: 'O-',
+    component: 'Packed Red Cells (PRBC)',
+    qty: 3,
+    priority: 'CRITICAL - STAT',
+    priorityType: 'critical',
+    elapsed: '4m ago',
+    defaultAction: 'Approve & Dispense',
+    status: 'Pending Dispatch'
+  },
+  {
+    id: 'REQ-8901',
+    hospital: 'St. Jude Pediatric Wing',
+    locationDetail: 'Surgery OR-3 (Cardiothoracic)',
+    group: 'A+',
+    component: 'Platelet Concentrates (PC)',
+    qty: 2,
+    priority: 'CRITICAL - STAT',
+    priorityType: 'critical',
+    elapsed: '12m ago',
+    defaultAction: 'Approve & Dispense',
+    status: 'Pending Dispatch'
+  },
+  {
+    id: 'REQ-8898',
+    hospital: 'Memorial General Hospital',
+    locationDetail: 'Oncology Ward 5B',
+    group: 'B+',
+    component: 'Fresh Frozen Plasma (FFP)',
+    qty: 4,
+    priority: 'High Priority',
+    priorityType: 'high',
+    elapsed: '28m ago',
+    defaultAction: 'Release to Van #2',
+    status: 'In Packaging'
+  },
+  {
+    id: 'REQ-8895',
+    hospital: 'Northwest Surgical Pavilion',
+    locationDetail: 'Scheduled Orthopedic Cases',
+    group: 'O+',
+    component: 'Whole Blood (WB)',
+    qty: 5,
+    priority: 'Routine Surgery',
+    priorityType: 'routine',
+    elapsed: '1h 14m ago',
+    defaultAction: 'Pack Courier',
+    status: 'Scheduled'
+  },
+  {
+    id: 'REQ-8893',
+    hospital: "Highland Women & Children's",
+    locationDetail: 'Maternity Ward (Pre-Op)',
+    group: 'A-',
+    component: 'Packed Red Cells (PRBC)',
+    qty: 2,
+    priority: 'Routine Surgery',
+    priorityType: 'routine',
+    elapsed: '1h 45m ago',
+    defaultAction: 'Pack Courier',
+    status: 'Scheduled'
+  },
+  {
+    id: 'REQ-8890',
+    hospital: 'Eastside Cardiac Center',
+    locationDetail: 'Coronary Care Unit (CCU)',
+    group: 'AB-',
+    component: 'Cryoprecipitate',
+    qty: 1,
+    priority: 'High Priority',
+    priorityType: 'high',
+    elapsed: '2h 10m ago',
+    defaultAction: 'Release to Van #1',
+    status: 'Ready for Courier'
+  },
+  {
+    id: 'REQ-8887',
+    hospital: 'Metro Urgent Care North',
+    locationDetail: 'Emergency Bay 2',
+    group: 'B-',
+    component: 'Packed Red Cells (PRBC)',
+    qty: 2,
+    priority: 'CRITICAL - STAT',
+    priorityType: 'critical',
+    elapsed: '2h 25m ago',
+    defaultAction: 'Approve & Dispense',
+    status: 'Pending Dispatch'
+  }
+];
